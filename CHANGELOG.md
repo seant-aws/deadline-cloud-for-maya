@@ -1,3 +1,6 @@
+COMMIT 10d45ed: test only: drop the upstream-repository guard
+
+COMMIT 6cdc8f4: test only: point Release: Bump at test-bump-split-aws
 ## 0.15.25 (2026-12-28)
 
 ### Features
