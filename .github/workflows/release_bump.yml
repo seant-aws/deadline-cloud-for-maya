@@ -75,7 +75,7 @@ jobs:
     needs: CheckForBump
     if: needs.CheckForBump.outputs.should_bump == 'true'
     name: Version Bump
-    uses: aws-deadline/.github/.github/workflows/reusable_bump.yml@mainline
+    uses: seant-aws/openjd-dot-github/.github/workflows/reusable_bump.yml@test-bump-split-aws
     permissions:
       id-token: write
       contents: write
