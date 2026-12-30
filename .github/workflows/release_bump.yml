@@ -21,9 +21,6 @@ concurrency:
 
 jobs:
   CheckForBump:
-    if: >-
-      github.repository == 'aws-deadline/deadline-cloud-for-maya' &&
-      github.ref == 'refs/heads/mainline'
     runs-on: ubuntu-latest
     permissions:
       contents: read
